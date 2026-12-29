@@ -48,3 +48,11 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; }
 #categories .active { background: var(--btn); color: #fff; }
 .primary { background: #c87d4b; }
 aside { border-top-color: #c87d4b; }
+
+.requests { background: linear-gradient(135deg, #2c1e18, #4b3227); color: #fff; border-radius: 14px; padding: 20px; margin-bottom: 20px; }
+.requests h2 { font-size: 1.25rem; }
+.requests div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.requests button { background: rgb(255 255 255 / .14); color: #fff; border-color: rgb(255 255 255 / .2); }
+.requests button:hover { background: rgb(255 255 255 / .25); }
+#requestMsg { margin-top: 10px; color: #f2c9a5; }
+#requestMsg:empty { display: none; }

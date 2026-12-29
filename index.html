@@ -19,6 +19,17 @@
 
   <main>
     <section>
+      <div class="requests">
+        <h2>Need anything at your table?</h2>
+        <p>Tap a quick request to alert our cafe baristas &amp; floor staff immediately.</p>
+        <div>
+          <button data-request="Water Refill">💧 Water Refill</button>
+          <button data-request="Call Waiter">🙋 Call Waiter</button>
+          <button data-request="Cutlery">🍴 Cutlery</button>
+          <button data-request="Wi-Fi">📶 Wi-Fi Pass</button>
+        </div>
+        <p id="requestMsg" role="status"></p>
+      </div>
       <input id="search" type="search" placeholder="Search the menu" aria-label="Search the menu">
       <nav id="categories"></nav>
       <div id="menu"></div>

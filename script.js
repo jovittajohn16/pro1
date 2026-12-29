@@ -103,3 +103,11 @@ $("order").addEventListener("click", placeOrder);
 renderCategories();
 renderMenu();
 renderCart();
+
+document.querySelectorAll("[data-request]").forEach(btn => btn.addEventListener("click", () => {
+  const r = btn.dataset.request;
+  $("requestMsg").textContent = r === "Wi-Fi"
+    ? "📶 Wi-Fi: BrewHearth_5G | Password: freshroast2026"
+    : `🔔 Request sent to staff: ${r} (${$("table").value})`;
+}));
+

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brew &amp; Hearth Cafe: order and bill</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Brew &amp; Hearth Cafe</h1>
+    <label>Table
+      <select id="table">
+        <option>Table 04</option><option>Table 01</option><option>Table 02</option><option>Patio 07</option><option>Takeaway</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    <section>
+      <input id="search" type="search" placeholder="Search the menu" aria-label="Search the menu">
+      <nav id="categories"></nav>
+      <div id="menu"></div>
+    </section>
+
+    <aside>
+      <h2>Your order</h2>
+      <ul id="cart"></ul>
+      <input id="guest" placeholder="Your name" aria-label="Your name">
+      <div class="row">
+        <input id="promo" placeholder="Promo code (CAFE10)" aria-label="Promo code">
+        <select id="payment" aria-label="Payment method">
+          <option>UPI / QR</option><option>Card</option><option>Cash</option>
+        </select>
+      </div>
+      <div id="bill"></div>
+      <button id="order" class="primary">Place order</button>
+    </aside>
+  </main>
+
+  <dialog id="receipt">
+    <pre id="receiptText"></pre>
+    <button onclick="window.print()">Print</button>
+    <button onclick="document.getElementById('receipt').close()">Close</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
